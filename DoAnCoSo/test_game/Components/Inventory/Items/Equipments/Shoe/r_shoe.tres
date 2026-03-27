@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="Shoe" format=3 uid="uid://bxylbbl1mtieu"]
+
+[ext_resource type="Resource" uid="uid://dteg1duqcwv5y" path="res://Components/Inventory/Items/itemEffect/special_effect_manager.tres" id="1_i6oi8"]
+[ext_resource type="Script" uid="uid://bbwe5tgm26714" path="res://Components/Inventory/Items/Equipments/shoe.gd" id="2_li4y3"]
+[ext_resource type="Texture2D" uid="uid://diiyssyv4ccnm" path="res://pixelArt/EditAccets/buff_icon/64x64.png" id="3_mgiem"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7rei"]
+atlas = ExtResource("3_mgiem")
+region = Rect2(2.61465, 7750.99, 56.405, 55.981)
+
+[resource]
+script = ExtResource("2_li4y3")
+random_main_stat = Vector2(2, 10)
+how_much = 1000
+rarity = 0
+name = "Giày thường"
+texture = SubResource("AtlasTexture_j7rei")
+value = 450
+can_user = true
+metadata/_custom_type_script = "uid://bbwe5tgm26714"
